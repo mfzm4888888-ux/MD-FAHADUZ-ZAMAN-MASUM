@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Fahaduz Zaman Masum | Official Website</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Official personal website of MD Fahaduz Zaman Masum. Portfolio, skills, and contact information.">
+    <meta name="keywords" content="MD Fahaduz Zaman Masum, Masum, Personal Website, Portfolio, Bangladesh">
+    <meta name="author" content="MD Fahaduz Zaman Masum">
+
+    <!-- Open Graph (Facebook) -->
+    <meta property="og:title" content="MD Fahaduz Zaman Masum | Official Website">
+    <meta property="og:description" content="Visit my official personal website to know more about me.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0f172a;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: rgba(0,0,0,0.6);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        nav h2 {
+            font-weight: 600;
+            color: #38bdf8;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid #38bdf8;
+            margin-bottom: 20px;
+            object-fit: cover;
+            animation: zoomIn 1.5s ease-in-out;
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        header h1 {
+            font-size: 40px;
+            font-weight: 700;
+        }
+
+        header p {
+            max-width: 600px;
+            margin: 15px 0;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #38bdf8;
+            color: #0f172a;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+            transform: scale(1.05);
+        }
+
+        section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #38bdf8;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 768px){
+            header h1{
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>Masum</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <img src="your-photo.jpg" alt="Profile Photo">
+    <h1>MD Fahaduz Zaman Masum</h1>
+    <p>I am building my professional digital identity and growing my personal brand online with creativity and dedication.</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am passionate about technology, online branding, and self-development. This website represents my professional presence on the internet.</p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Creating responsive and modern websites.</p>
+        </div>
+        <div class="card">
+            <h3>Digital Branding</h3>
+            <p>Building strong personal and online identity.</p>
+        </div>
+        <div class="card">
+            <h3>Content Creation</h3>
+            <p>Creative and engaging online content strategy.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your@email.com</p>
+    <p>Facebook: fb.com/yourprofile</p>
+</section>
+
+<footer>
+    © 2026 MD Fahaduz Zaman Masum | All Rights Reserved
+</footer>
+
+</body>
+</html>
